@@ -2,8 +2,8 @@
 
 A lightweight, enterprise-minded reference implementation showing how to turn **dashboard metric shifts** into **verified executive briefs** using **deterministic DuckDB variance math** + **Gemini API narration** + **Streamlit**.
 
-<!-- > 📺 **Watch the Walkthrough:** [YouTube Channel](https://www.youtube.com/@telexhere)  -->
-> 📝 **Portal:** [telex.here]([https://telex.here](https://telex.here/articles/ai-kpi-narrator-guide))
+<!-- > 📺 **Watch the Walkthrough:** [YouTube Channel](https://www.youtube.com/@telexhere) -->
+> 📝 **Portal:** [telex.here](https://telex.here/articles/ai-kpi-narrator-guide)
 
 ---
 
